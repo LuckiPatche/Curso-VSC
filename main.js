@@ -1,1 +1,1 @@
-console.log("rubia")
+console.log("soy negro soy feo pero soy asesino")
